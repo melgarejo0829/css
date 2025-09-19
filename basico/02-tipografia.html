@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>conceptos de css: tipografia</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Diplomata&display=swap" rel="stylesheet">
+    <style>
+        /*elegir un color de fondo y aplicarlo a la pagina*/
+        body {
+            background-color: rgb(50, 72, 114);
+            font-family: "Diplomata", serif;
+        }
+
+        /*color de letra para el titulo*/
+        h1 {
+            color: #2E4172;
+        }
+
+        /*color de fondo para el header*/
+        header {
+            background-color: rgb(32, 102, 194);
+
+        }
+
+        .fuente-principal {
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .fuente-secundaria {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .tam-px {
+            font-size: 18px;
+        }
+
+        .tam-em {
+            font-size: 1.8em;
+        }
+
+        h2 {
+            font-family: fantasy;
+            font-size: 1.1em;
+        }
+
+        .fuente-grosor-normal {
+            font-weight: 400;
+        }
+
+        .fuente-grosor-max {
+            font-weight: 900;
+        }
+
+        .fuente-grosor-debil {
+            font-weight: 100;
+        }
+
+        .fuente-prueba-grosor {
+            font-size: 2.1em;
+        }
+
+        .fuente-estilo {
+            font-style: italic;
+        }
+
+        .interlineado-peque {
+            line-height: 1;
+        }
+
+        .interlineado-normal {
+            line-height: 1.6;
+        }
+
+        .interlineado-grande {
+            line-height: 2.6;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <header>
+        <h1>Ejemplos de tipografias en css</h1>
+    </header>
+    <main>
+        <section>
+            <h2 class="titulo secundario">tipo de fuente: font-family</h2>
+            <p class="fuente-principal">
+                este parrafo usa la fuente, 'Courier New', Courier, monospace;
+            </p>
+            <p class="fuente-secundaria">
+                este parrafo usa la fuente, Georgia, 'Times New Roman', Times, serif;
+            </p>
+        </section>
+        <section>
+            <h2>tamaño de fuente: font-size</h2>
+            <p class="tam-px">texto en 18px (pixeles)</p>
+            <p class="tam-em">texto en 1.8em</p>
+        </section>
+
+        <section>
+            <h2>grosor de funte: font-weight</h2>
+            <p class="fuente-grosor-normal fuente-prueba-grosor">
+                parrafo normal
+            </p>
+            <p class="fuente-grosor-max fuente-prueba-grosor">
+                parrafo grosor maximo
+            </p>
+            <p class="fuente-grosor-debil fuente-prueba-grosor">
+                parrafo grosor debil
+            </p>
+
+            <p class="fuente-estilo">
+                aplicamos font-style
+            </p>
+
+
+
+        </section>
+
+        <section>
+            <h2> altura de lineas (interlineado): line-height</h2>
+            </h2>
+            <p class="interlineado-peque">este texto tiene interlineado pequeño. Lorem ipsum dolor sit amet, consectetur
+                adipisicing elit. Ab, odio
+                expedita fugiat magni nulla enim? Deleniti beatae, aliquid repudiandae inventore repellendus at quod
+                ducimus atque deserunt est illum dolore consectetur?</p>
+
+            <p class="interlineado-normal">este texto tiene interlineado normal. Lorem ipsum, dolor sit amet consectetur
+                adipisicing elit. Neque
+                eveniet optio repellendus maxime ad eum? At beatae iste aliquid doloremque quibusdam earum tenetur ipsam
+                iusto, alias aliquam, assumenda quisquam repellendus?</p>
+            <p class="interlineado-grande">este texto tiene interlineado grande. Lorem ipsum dolor sit, amet consectetur
+                adipisicing elit. Similique
+                ex et sequi maxime rerum labore blanditiis quisquam exercitationem repellendus tempora eaque maiores
+                inventore cum, culpa pariatur qui, saepe sunt delectus.</p>
+
+        </section>
+
+
+
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
