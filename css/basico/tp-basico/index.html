@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>redimi2</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Notable&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Victor+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+
+    <style> /*la etiqueta style es la que contiene todo lo estetico del HTML*/
+        .borde-img {
+            border: 3px solid #1D3461; /*la etiqueta border es para dar un borde en este caso a la imagen pero puede ser para cualquier otro parametro*/
+            border-radius: 100%; /*la etiqueta border-radius es para dar una cierta curvatura al borde*/
+        }
+
+
+        .borde-lista {
+            border: 3px solid #1D3461;
+            border-radius: 10px;
+            background-color: #6A93C5;/*la etiqueta background-color sirve para dar un color de fondo, en este caso el color de fondo de la lista*/
+            padding: 10px;/*el padding*/
+            list-style: none;
+
+        }
+
+        body {
+            background-color: #829CBC;
+            font-family: "Victor Mono", monospace;
+            text-align: justify;
+        }
+
+        input {
+            background-color: #97B1C8;
+            border: 3px solid #1D3461;
+            border-radius: 10px;
+        }
+
+        select {
+            background-color: #97B1C8;
+            border: 3px solid #1D3461;
+            border-radius: 10px;
+            width: 95%;
+
+        }
+
+        textarea,
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            background-color: #97B1C8;
+            border: 3px solid #1D3461;
+            border-radius: 10px;
+            width: 95%;      
+            /*width es el ancho de un elemento. coloco 100% ocupara TODO el espacio a lo ancho disponible*/
+            padding: 4px;
+
+        }
+
+        h1 {
+            font-family: "Notable", sans-serif;
+        }
+
+        .espacio-parrafo {
+            line-height: 1.6;
+            font-weight: 400;
+            color: #97B1C8
+        }
+
+        h2 {
+
+            font-size: 1.9em;
+        }
+
+        label {
+            font-size: 1.5em;
+            font-weight: 400;
+            color: #97B1C8
+        }
+
+        .btn {
+            border: 3px solid #304d6d00;
+            border-radius: 5px;
+            color: #ffffff;
+            font-weight: 900;
+            padding: 10px;
+
+
+        }
+
+        #btn-contacto {
+            background-color: #0B3954;
+        }
+
+        #btn-portafolio {
+            background-color: #8C2927;
+        }
+
+        header {
+
+            text-align: center;
+            border-bottom: 3px solid #3a5894;
+
+        }
+
+        main {
+            background-color: #0b6497;
+            width: 500px;
+            padding: 15px;
+            margin: 0 auto;
+            /*aplica un margen 0 al top y al bottom. auto es acomodar automaticamente el espacio que me queda entre la caja de 450px y el resto de la pantalla*/
+            box-shadow: 9px 0px 19px 1px #4F6872;
+        }
+
+        .botones {
+            border-top: 3px dashed #1D3461;
+            padding: 15px;
+        }
+    </style>
+
+
+
+
+
+</head>
+
+<body>
+    <header>
+        <div><img src="./asset.html/redimi2.jpg" alt="redimi2" width="150px" class="borde-img"></div>
+        <!--agregue una imagen al header con el atributo img y le inclui una clase llamada borde-img-->
+        <h1>Redimi2</h1><!--titulo principal de la pagina-->
+        <p>Rapero y Compositor Cristiano</p><!--profesion del cantante elegido-->
+    </header>
+
+    <main><!--la etiqueta main representa todo el contenido del documento-->
+        <section><!--en este section se visualiza la biografia del cantante, y otros datos relevantes -->
+            <h2>Acerca de Redimi2</h2><!--sub titulo-->
+            <p class="espacio-parrafo">
+                <!--este parrafo contiene la biogrfia del cantante e inclui una clase llamada espacio-parrafo-->
+                Redimi2, cuyo nombre real es Willy González Cruz, nació el 3 de junio de 1979 en Santo Domingo,
+                República Dominicana. Es un pionero del rap cristiano en América Latina y una de las voces más
+                influyentes dentro
+                de la música urbana con mensaje de fe. Su interés por la música rap comenzó a manifestarse alrededor de
+                los 12 años, y para los 15 ya era el género que dominaba su atención. Sin embargo, durante su juventud,
+                también enfrentó situaciones difíciles, como el contacto con drogas y ambientes de calle. Su vida dio un
+                giro radical en 1999, cuando tuvo un encuentro con la fe cristiana, experiencia que lo llevó a abandonar
+                su antigua vida y dedicar su talento a Dios.
+            </p>
+
+            <ul class="borde-lista"><!--utilise esta lista para mostrar informacion mas detallada-->
+                <li><strong>Email:</strong> Redimi2@gmail.com</li>
+                <!--en este elemanto se muestra el email y se utiliza la etiqueta strong para poner en negrita una palabra-->
+                <li><strong>ubicacion:</strong> Santo Domingo, Republica Dominicana</li>
+                <li><strong>Experiencia:</strong> Más de 25 años</li>
+            </ul>
+
+        </section>
+        <section><!--en esta section se encuentra el formulario de contacto-->
+            <form action="" method="post"> <!--etiqueta de apertura, y la que contien todo el formulario-->
+
+                <h2>Contacto con Redimi2</h2> <!--titulo del formulario-->
+
+                <div><!--las etiquetas div separan los campor de entradas de datos-->
+                    <label for="nombre">Nombre
+                        completo</label><!--la etiqueta label se vincula con el input madiante un id-->
+                </div>
+                <div>
+                    <input type="text" name="nombre" id="nombre " placeholder="Escribe tu nombre completo"
+                        required><!--la etiqueta placeholder hace que se vea un mensaje orientativo dentro del campo de entrada -->
+                    <p>Este campo es obligatorio</p>
+                </div>
+
+                <div> <label for="email">Correo electronico</label></div>
+                <div>
+                    <input type="email" name="email"
+                        id="email"><!--en la etiqueta input mustra el tipo de dato, el nombre y el id de los prametros-->
+                    <p>por favor ingrese un email valido</p>
+                </div>
+                <div><label for="contraseña">Contraseña</label></div>
+
+                <div>
+                    <input type="password" name="contraseña" id="contraseña">
+                    <p>la contraseña debe tener al menos 8 caracteres </p>
+                </div>
+
+                <div><label for="telefono">Telefono</label></div>
+
+                <div>
+                    <input type="text" name="telefono" id="telefono " placeholder="opcional" required>
+
+                </div>
+
+                <div><label for="pais">Pais</label></div>
+                <div> <select name="pais"
+                        id="pais"><!--este div contiene la etiqueta select que esta etiqueta despliega una lista en este caso de paises, para seleccionar uno-->
+                        <option value="">Seleccione el pais</option>
+                        <option value="republica dominicana">Republica Dominicana</option>
+                        <!--la etiqueta option es una del las opciones que se pueden elegir dentro de un select-->
+                        <option value="puerto rico">Puerto Rico</option>
+                        <option value="argentina">Argentina</option>
+                        <option value="mexico">México</option>
+                        <option value="colombia">Colombia</option>
+                        <option value="estados unidos">Estados Unidos</option>
+                        <option value="españa">España</option>
+                        <option value="chile">Chile</option>
+                    </select>
+
+                </div>
+
+                <div><label for="comentario">Intereses (opcional)</label></div>
+                <div>
+                    <textarea name="comentario" id="comentario" cols="30" rows="3"
+                        placeholder="Cuéntanos sobre tus intereses..."></textarea><!--la etiqueta textarea sirve para crea una caja para escribir comentarios y utilise las etequetas cols para la cantidad de columnas y rows para la cantidad de filas de la caja-->
+                </div>
+
+                <div> <input type="checkbox" name="final" id="final" value="final"></div>
+
+                <div> <label for="final">Acepto los terminos y condiciones</label>
+                    <p>Debes aceptar los terminos para continuar</p>
+                </div>
+
+
+                <div class="botones">
+                    <!--button crea un boton-->
+                    <button type="submit" id="btn-contacto"
+                        class="btn">Contactar</button><!--la etiqueta button crea un boton en este caso un boton para contactarce con el mager del cantante y le agregue una clase llamada btn -->
+                    <button type="submit" id="btn-portafolio" class="btn">Portafolio</button>
+                </div>
+
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
