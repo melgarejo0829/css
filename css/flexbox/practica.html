@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practica ejercicio a de flexbox</title>
+
+    
+    <style>
+        body {
+            background: #cf4e86;
+            background: linear-gradient(68deg, rgba(207, 78, 134, 1) 0%, rgba(196, 85, 145, 1) 9%, rgba(180, 96, 162, 1) 22%, rgba(162, 108, 181, 1) 37%, rgba(124, 133, 220, 1) 69%, rgba(109, 143, 236, 1) 82%, rgba(103, 147, 242, 1) 87%, rgba(95, 152, 250, 1) 94%, rgba(148, 187, 233, 1) 100%);
+        }
+
+        /*main*/
+        .container {
+            display: flex;
+            justify-content:space-around;
+            background-color: #ffff;
+            gap: 20px;
+            padding: 10px;
+        
+        }
+
+        .container section {
+            display: flex;
+            align-items: center;
+            gap:10px;/*gap separa los hermanos de un container flex (debe estar en display flex)*/
+            width: 200px;
+        }
+
+        .item-img {
+            width: 50px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <main class="container"> <!-- container flex-->
+        <section><!-- item flex 1 container -->
+            <!-- envio -->
+            <img src="./camion.png" alt="camion" class="item-img">
+            <p>
+                ENVÍOS A TODO EL PAÍS Y RETIRO POR SUCURSALES ANDREANI
+            </p>
+        </section>
+
+        <section><!-- item flex 2 container-->
+            <!-- pago -->
+            <img src="./tarjeta.png" alt="tarjeta" class="item-img">
+            <p>
+                PÁGA CON 2 TARJETAS DE CRÉDITO O DÉBITO
+            </p>
+        </section>
+
+        <section><!-- item flex 3 container-->
+            <!-- ubicacion -->
+            <img src="./ubicacion.png" alt="ubicacion" class="item-img">
+            <P>
+                RETIRÁ GRATIS EN 2 HORAS EN NUESTROS FLAGSHIP STORE
+            </P>
+        </section>
+
+    </main>
+
+
+
+
+</body>
+
+</html>
